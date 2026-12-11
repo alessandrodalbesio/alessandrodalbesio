@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alessandro Dalbesio</title>
+<meta name="description" content="Alessandro Dalbesio — Founding AI Engineer at Arqh in Zurich. I take AI products from first prototype to production.">
+<style>
+  :root {
+    --bg: #fbfaf8; --fg: #1d1d1f; --muted: #6b6b70; --line: #e6e3de;
+    --card: #ffffff; --accent: #c2410c; --tag: #f1eee9;
+  }
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.65 ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  nav {
+    position: sticky; top: 0; z-index: 10; backdrop-filter: blur(10px);
+    background: color-mix(in srgb, var(--bg) 85%, transparent);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; padding-block: 14px; }
+  nav .name { font-weight: 650; color: var(--fg); }
+  nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-size: 15px; }
+  nav ul a { color: var(--muted); }
+  nav ul a:hover { color: var(--fg); text-decoration: none; }
+  .wrap { max-width: 860px; margin: 0 auto; padding-inline: 24px; }
+  header { padding: 80px 0 56px; display: flex; gap: 40px; align-items: flex-start; }
+  header img { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 1px solid var(--line); margin-top: 4px; }
+  h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.1; margin: 0 0 10px; letter-spacing: -0.02em; }
+  .tagline { font-size: 20px; line-height: 1.35; text-wrap: balance; color: var(--fg) !important; font-weight: 500; margin-bottom: 10px !important; }
+  .meta { font-size: 15px; margin-bottom: 18px !important; }
+  header p.lead { color: #3d3d42; }
+  .job { display: grid; grid-template-columns: 150px 1fr; gap: 6px 28px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .job:last-of-type { border-bottom: 0; }
+  .job .when { color: var(--muted); font-size: 14px; padding-top: 3px; }
+  .job h3 { margin: 0 0 2px; font-size: 18px; }
+  .job .org { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+  .job p { margin: 0; }
+  .job .tags { margin: 0 0 10px; }
+  .stack { margin: 28px 0 0; color: var(--muted); font-size: 15px; }
+  @media (max-width: 640px) { .job { grid-template-columns: 1fr; } }
+  header p { margin: 0 0 10px; color: var(--muted); }
+  header p strong { color: var(--fg); font-weight: 600; }
+  .cta { display: flex; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
+  .btn { padding: 9px 18px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg); font-size: 15px; font-weight: 500; }
+  .btn.primary { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  .btn:hover { text-decoration: none; opacity: .85; }
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin: 0 0 28px; font-weight: 600; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .tag { background: var(--tag); color: var(--muted); font-size: 12.5px; font-weight: 500; padding: 3px 10px; border-radius: 999px; }
+  footer { padding: 48px 0 80px; border-top: 1px solid var(--line); }
+  footer p { color: var(--muted); }
+  @media (max-width: 640px) {
+    header { flex-direction: column; align-items: flex-start; gap: 24px; padding-top: 48px; }
+    header img { width: 112px; height: 112px; }
+    nav ul { gap: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="name" href="#">Alessandro Dalbesio</a>
+    <ul>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header>
+    <img src="images/profile.jpg" alt="Alessandro Dalbesio">
+    <div>
+      <h1>Alessandro Dalbesio</h1>
+      <p class="tagline">Founding AI Engineer at <a href="https://www.arqh.ch">Arqh</a>. I take AI products from first prototype to customers using them in production.</p>
+      <p class="meta">Zurich · MSc Robotics, EPFL</p>
+      <p class="lead">I'm most at home where engineering meets customers: real data, existing systems to integrate with, and requirements still taking shape.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:alessandrodalbesio@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/alessandro-dalbesio/">LinkedIn</a>
+        <a class="btn" href="https://github.com/alessandrodalbesio">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="when">Sep 2026 – now</div>
+      <div>
+        <h3>Founding AI Engineer</h3>
+        <p class="org">Arqh · Zurich</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">LLM agents</span><span class="tag">Azure</span><span class="tag">Kubernetes</span></div>
+        <p>Leading the team building Arqh's AI-agent platform for dispatch workflows: agents handle routine road-freight work across calls, email and WhatsApp while dispatchers stay in control. I designed the core engine, combining deterministic logic with LLM agents, and took it from first prototype to a sales-ready release in about two months, on Azure and Kubernetes.</p>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Sep 2025 – Aug 2026</div>
+      <div>
+        <h3>Founding Data Scientist</h3>
+        <p class="org">Arqh · Zurich</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Optimization</span><span class="tag">Product ownership</span></div>
+        <p>Product owner of Arqh's AI planning product for fuel-logistics dispatchers. Took it from a solution built for one Swiss customer to a product that works across customers and regions. Pilots with large distributors in the Netherlands and Germany went live within a month, producing plans in minutes instead of a full day of manual work.</p>
+      </div>
+    </div>
+    <div class="job">
+      <div class="when">Jan 2025 – Jul 2025</div>
+      <div>
+        <h3>Master's thesis</h3>
+        <p class="org">Arqh &amp; EPFL (Prof. Daniel Kuhn) · graded 6/6</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Gurobi</span><span class="tag">Optimization</span></div>
+        <p>Designed a new optimization method for multi-day fuel delivery planning, a problem variant with no existing approach in the literature. It beat the existing solver by ~15× in speed and ~5 points of profit margin on a Swiss distributor's real data, and became the core of Arqh's planning product.</p>
+      </div>
+    </div>
+    <p class="stack">Day to day I work in Python with LLM agents, optimization solvers and Azure/Kubernetes, and I'm comfortable picking up whatever a customer's stack needs.</p>
+  </section>
+
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Reach me by <a href="mailto:alessandrodalbesio@gmail.com">email</a> or on <a href="https://www.linkedin.com/in/alessandro-dalbesio/">LinkedIn</a>.</p>
+  </div>
+</footer>
+
+</body>
+</html>
